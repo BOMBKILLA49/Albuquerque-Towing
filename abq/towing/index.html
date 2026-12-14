@@ -71,6 +71,16 @@
 
   .sticky { position:fixed; left:0; right:0; bottom:0; z-index:10; padding:10px 12px calc(10px + env(safe-area-inset-bottom)); background:rgba(20,20,20,.96); border-top:1px solid var(--line); }
   .sticky a { display:flex; align-items:center; justify-content:center; gap:8px; max-width:520px; margin:0 auto; background:var(--orange); color:#fff; text-decoration:none; font-weight:800; font-size:20px; padding:14px; border-radius:12px; }
+
+  .kw p { max-width:720px; }
+  .checks { list-style:none; padding:0; margin:14px 0 0; display:grid; gap:8px; max-width:720px; }
+  .checks li { padding-left:26px; position:relative; }
+  .checks li::before { content:"✓"; position:absolute; left:0; color:var(--orange); font-weight:800; }
+  .why { display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:12px; }
+  .why div { background:var(--ink-2); border:1px solid var(--line); border-radius:12px; padding:14px 16px; }
+  .why b { display:block; margin-bottom:4px; font-size:17px; }
+  .why p { margin:0; color:var(--muted); font-size:15px; }
+  .cta-mid { margin-top:22px; }
 </style>
 </head>
 <body>
@@ -91,7 +101,6 @@
         <span aria-hidden="true">📞</span>
         <span>Call (575) 418-0601<small>Tap to call · answered 24/7</small></span>
       </a>
-      <a class="btn-quote" href="https://www.selftow.com/quote.html">Or get an instant price online →</a>
 
       <ul class="points">
         <li>Answered 24/7</li>
@@ -102,12 +111,74 @@
     </div>
   </div>
 
+
+
+  <section class="kw" data-h="abq">
+    <div class="wrap">
+      <h2>Local Albuquerque towing, day or night</h2>
+      <p>When you need towing in Albuquerque, you want a tow truck that's already close by and a driver who knows the area. We have a large network of tow trucks across Albuquerque and the metro area, so the closest available truck heads your way — in town, on I-25, I-40, Paseo del Norte and Coors, or out past the edge of town.</p>
+      <p>Breakdown, accident, a car that won't start or a vehicle that has to be moved: one call to (575) 418-0601 gets a Albuquerque tow truck on the way, any hour of the day.</p>
+      <ul class="checks">
+        <li>Cars, pickups, SUVs and vans</li>
+        <li>Breakdowns, accidents and no-starts</li>
+        <li>Towed to a shop, your home or anywhere you choose</li>
+        <li>24/7, including nights, weekends and holidays</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="kw" data-h="nearme" hidden>
+    <div class="wrap">
+      <h2>Towing near you in Albuquerque — the closest truck, not the next one in line</h2>
+      <p>If you're searching for towing near you, you're probably stuck right now. Tell us where you are — an address, a cross street, or the nearest exit, cross street or landmark — and we send the closest available tow truck to you.</p>
+      <p>Our network of tow trucks is spread across Albuquerque and the metro area, so there's usually a truck nearby whether you're in town or out on the highway. Most Albuquerque calls get a truck in 30–45 minutes.</p>
+      <ul class="checks">
+        <li>The closest available tow truck is sent to you</li>
+        <li>A large network of tow trucks across the Albuquerque metro</li>
+        <li>Drivers who know Albuquerque and its roads</li>
+        <li>Your price upfront, before the truck is sent</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="kw" data-h="truck" hidden>
+    <div class="wrap">
+      <h2>Need a tow truck in Albuquerque? One call and it's on the way</h2>
+      <p>Whether your car broke down, won't start or was in an accident, we get a tow truck to you fast. We send the closest available truck from our network across Albuquerque and the metro area — the right truck for your car, pickup, SUV or van.</p>
+      <p>Call (575) 418-0601, tell us where you are and where the vehicle needs to go, and you'll know your price before the truck is sent. Most Albuquerque calls get a truck in 30–45 minutes.</p>
+      <ul class="checks">
+        <li>Tow trucks ready 24/7</li>
+        <li>Closest available truck sent to you</li>
+        <li>Cars, pickups, SUVs and vans</li>
+        <li>Upfront price, no surprises when the truck arrives</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="kw" data-h="service" hidden>
+    <div class="wrap">
+      <h2>24/7 tow service anywhere in Albuquerque</h2>
+      <p>Our tow service covers all of Albuquerque and the metro area around the clock. With a large network of tow trucks across the city, we send the closest available truck so you're not waiting on one coming from across town.</p>
+      <p>Local drivers who know Albuquerque's streets and highways, an upfront price on the call, and a tow to the shop, your home or wherever you need it. Most Albuquerque calls get a truck in 30–45 minutes.</p>
+      <ul class="checks">
+        <li>Tow service 24 hours a day, 7 days a week</li>
+        <li>Closest available truck sent to you</li>
+        <li>Drivers who know Albuquerque — I-25, I-40, Paseo del Norte and Coors</li>
+        <li>Upfront price before anything is dispatched</li>
+      </ul>
+    </div>
+  </section>
+
   <section>
     <div class="wrap">
-      <h2>Watch how it works</h2>
-      <video controls playsinline preload="none" poster="/videos/customer-how-it-works-poster.jpg" style="display:block;width:100%;max-width:720px;height:auto;aspect-ratio:16/9;border-radius:14px;border:1px solid var(--line);background:#000;" aria-label="How SelfTow works: compare live towing prices and arrival times">
-        <source src="/videos/customer-how-it-works.mp4" type="video/mp4">
-      </video>
+      <h2>Why drivers in Albuquerque call us</h2>
+      <div class="why">
+        <div><b>A large network of tow trucks</b><p>Trucks spread across Albuquerque and the metro area, so one is usually close by.</p></div>
+        <div><b>The closest truck to you</b><p>We send the closest available tow truck, not whoever is next in line.</p></div>
+        <div><b>We know Albuquerque</b><p>From the Northeast Heights, Uptown and Nob Hill to the West Side, the South Valley and the Big I — and every on-ramp in between.</p></div>
+        <div><b>Upfront price, 24/7</b><p>You hear your price before the truck is sent. Answered day and night.</p></div>
+      </div>
+      <div class="cta-mid"><a class="btn-call" href="tel:+15754180601"><span aria-hidden="true">📞</span><span>Call (575) 418-0601<small>Tap to call · answered 24/7</small></span></a></div>
     </div>
   </section>
 
@@ -115,9 +186,9 @@
     <div class="wrap">
       <h2>How it works</h2>
       <ol class="steps">
-        <li><div><b>Call (575) 418-0601.</b> Tell us where you are, where the vehicle needs to go, and what you drive.</div></li>
-        <li><div><b>Get your price.</b> We quote it upfront, before anything is dispatched.</div></li>
-        <li><div><b>A tow truck comes to you.</b> Usually within 30–45 minutes anywhere in Albuquerque.</div></li>
+        <li><div><b>Call (575) 418-0601.</b> Tell us where you are (the nearest exit, cross street or landmark, an address or a landmark), where the vehicle needs to go, and what you drive.</div></li>
+        <li><div><b>Get your price.</b> You hear your price upfront, before anything is dispatched.</div></li>
+        <li><div><b>The closest tow truck comes to you.</b> Usually within 30–45 minutes in Albuquerque.</div></li>
       </ol>
     </div>
   </section>
@@ -168,6 +239,7 @@
 <script>
   // Match the headline to the ad group: final URLs end in ?h=<key>.
   (function () {
+    var DEFAULT = 'abq';
     var COPY = {
       truck:   ['Tow Truck in Albuquerque, 24/7', 'Need a tow truck near you? One call and a truck is on the way, usually in 30–45 minutes, with your price upfront.'],
       nearme:  ['Towing Near You in Albuquerque, 24/7', 'Tow trucks close to you all over Albuquerque. Usually there in 30–45 minutes, with your price upfront.'],
@@ -176,6 +248,9 @@
     };
     var m = /[?&]h=([a-z]+)/.exec(location.search);
     var copy = m && COPY[m[1]];
+    var key = (m && COPY[m[1]]) ? m[1] : DEFAULT;
+    var blocks = document.querySelectorAll('.kw');
+    for (var i = 0; i < blocks.length; i++) blocks[i].hidden = blocks[i].getAttribute('data-h') !== key;
     if (!copy) return;
     document.getElementById('headline').textContent = copy[0];
     document.getElementById('subhead').textContent = copy[1];
